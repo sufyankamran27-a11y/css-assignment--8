@@ -1,0 +1,521 @@
+body{
+     margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+      scroll-behavior: smooth;
+    }
+
+.helo{
+    position: relative;
+    right: 25px ;
+    background-color: white;
+    border-radius: 12px;
+    height: 60px;
+}
+
+
+
+    header {
+      width: 100%;
+      padding: 20px 50px;
+      background:#EBF1FF;
+      color: white;
+      display: flex;
+      align-items: center;
+     
+    }
+    header nav a {
+      color: black;
+      text-decoration: none;
+      background-color
+      :#EBF1FF;
+      justify-content: center;
+      display: inline;
+      margin-left: 35px;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    header nav a:hover {
+      color:#5a8bf7;
+    }
+.header nav img{
+    position:relative;
+    right: 120PX;
+}
+
+
+
+
+
+
+
+
+.part{
+     text-align:start;
+     position: absolute;
+     bottom: 12px   ;
+    
+}
+.part p{
+    font-size: 25px;
+    font-weight: bold;
+    position: relative;
+    bottom: 330px;
+}
+.area{
+ position:absolute;
+ bottom: 30px;`
+ text-align: center;    
+}
+.area svg{
+    height: 30px;
+    position: relative;
+    bottom:329px;
+    left: 145px;
+}
+.href{
+    position: absolute;
+    bottom: 20px;
+}
+.href a{
+    position: relative;
+    bottom: 360px;
+    left: 200px;
+    margin: 12px;
+    text-decoration: none;
+    color:BLACK;
+}
+.href  :hover{
+    color:#3A77FF;
+}
+
+.color {
+    position: absolute;
+    bottom: 10px;
+}
+.color img{
+    position: relative;
+    bottom: 170px;
+    border-radius: 6px;
+}
+.boxer img{
+    position: absolute;
+   bottom :2px;
+}
+.leader{
+    display: flex;
+    gap: 12px;
+}
+.leader input:hover{
+    border-color: #3A77FF;
+}
+
+.what input{
+    height: 40px;
+    width: 280px;
+    text-align: center;
+
+}
+.what img{
+    position: relative;
+    left: 50px;
+}
+.happen input{
+    height: 40px;
+    width: 500px;
+}
+.happen button{
+   background-color: #002F34;
+   color: white;
+   border: 1px solid;
+   height: 50px;
+   width: 150px;
+}
+.happen svg{
+    height: 30px;
+    color:white;
+    position: relative;
+    right: 140px;
+}
+
+.NEWloll{ 
+    
+    position: relative;
+    bottom: 210px;
+    right:500px;
+    padding: 580px;
+}
+.NEWloll p{
+
+    color: black;
+    font-weight: bold;    
+}
+.button{
+    position: relative;
+    bottom: 952px;
+    left: 200px;
+      font-weight: bold
+}
+.logo{
+    position: relative;
+    bottom: 1109px;
+    left: 320px;
+      font-weight: bold
+}
+.boxer{
+    position: absolute:2%;
+}
+.bolo{
+    position: relative;
+    bottom: 1280px;
+    left: 439px;
+      font-weight: bold
+}
+.xyyy{
+    position: relative;
+    bottom: 1450px;
+    left: 560px;
+      font-weight: bold
+}
+.xppp{
+    position: relative;
+    bottom: 1620px;
+    left: 690px;
+      font-weight: bold
+ }
+.lppp{
+    position: relative;
+    bottom: 1775px;
+    left: 815px;
+      font-weight: bold
+}
+.xmmm{
+    position: relative;
+    bottom: 1930px;
+    left: 940px;
+      font-weight: bold
+}
+.port{
+    position: relative;
+    bottom: 2080px;
+    left: 1080px;
+      font-weight: bold
+}
+.yyyy{
+    position: relative;
+    bottom: 2229px;
+    left: 1220px;
+      font-weight: bold
+}
+.weee{
+    position: relative;
+    bottom: 2240px;
+    left: 70px;
+      font-weight: bold
+}
+.ppp{
+   position: relative;
+    bottom:2392px;
+    left:200px;
+    font-weight: bold;
+}
+.zzz{
+    position: relative;
+    bottom: 2560px;
+    left:332px;
+    font-weight: bold;
+}
+.heading{
+    position: relative;
+    bottom: 2480px;
+    left: 40px;
+}
+.qqqq p{
+    font-weight: bold;}
+    .qqqq{
+        position: relative;
+        bottom: 2470px;
+        display: flex;
+        gap: 23px;
+    }
+    .oooo{
+        border-style: ridge;
+        border: 1px solid #c2bfbf;
+        height: 530px;
+        width: 390px;
+        padding: 12px;
+    }
+    .kkkk{
+         border-style: ridge;
+        border: 1px solid #c2bfbf;
+        height: 530px;
+        width: 390px;
+        padding: 12px;
+    }
+    .aaaa{
+ border-style: ridge;
+        border: 1px solid #c2bfbf;
+        height: 530px;
+        width: 280px;
+        padding: 12px;
+    }
+    .arial{
+        position: relative;
+        bottom: 2470px;
+        left: 40px;
+    }
+    .wwww{
+        border-style: ridge;
+        border: 1px solid #c2bfbf;
+        height: 530px;
+        width: 300px;
+        padding: 12px;
+    }
+    .oppp{
+        border-style: ridge;
+        border: 1px solid #c2bfbf;
+        height: 530px;
+        width: 300px;
+        padding: 12px;
+    }
+    .uuuu{
+        border-style: ridge;
+        border: 1px solid #c2bfbf;
+        height: 530px;
+        width: 300px;
+        padding: 12px;
+    }
+    .tbbb p{
+        font-weight: bold;
+    }
+    .tbbb{
+                position: relative;
+        bottom: 2450px;
+        display: flex;
+        gap: 23px;
+    }
+    .ullam{
+       border-style: ridge;
+       box-shadow: 0px 2px 8px rgba(0,0,0,0.2);
+       height: 200px;
+        border: 1px solid #c2bfbf;
+        height: 530px;
+        width: 300px;
+        padding: 12px;   
+    }
+   .sell-btn {
+    background:white;
+    border:3px solid;
+    border-radius:25px;
+    padding:6px 18px;
+    font-size:18px;
+    font-weight:bold;
+    border-color:#0097fb #ffce00 #000;
+    cursor:pointer;
+}
+.sell-btn{
+    position: relative;
+    bottom: 120px;
+    left: 1190px;
+}
+.part-2 a{
+    text-decoration: none;
+    color: black;
+    position: relative;
+    left: 80%;
+    bottom: 150px;
+    font-weight: bold;
+    font-size: 20px;
+
+}
+.part-2 a{
+    text-decoration: underline;
+}
+.part-2 a:hover{
+    text-decoration: none;
+}
+.uyuyuy{
+    position: relative;
+    bottom: 2427px;
+    left: 60PX;
+}
+.periodic{
+    position: relative;
+    bottom: 2410px;
+    display: flex;
+    gap: 20px;
+}
+.periodic p{
+    font-weight: bold;
+}
+.popo{
+     border-style: ridge;
+        border: 1px solid #c2bfbf;
+        height: 530px;
+        width: 300px;
+        padding: 12px;
+}
+.world{
+     border-style: ridge;
+        border: 1px solid #c2bfbf;
+        height: 530px;
+        width: 300px;
+        padding: 12px;
+}
+.woooll{
+     border-style: ridge;
+        border: 1px solid #c2bfbf;
+        height: 530px;
+        width: 300px;
+        padding: 12px;
+}
+.roooo{
+     border-style: ridge;
+        border: 1px solid #c2bfbf;
+        height: 530px;
+        width: 300px;
+        padding: 12px;
+}
+.picture img{
+    padding: 50px;
+    position: relative;
+    bottom:
+     2430px;
+}
+.lool{
+    background-color:#EBF1FF;
+    height: 200px;
+    position: relative;
+    bottom: 2290px;
+}
+.elit span{
+    color: #2162f0;
+    font-size: 20px;
+    font-weight: bold;
+}
+.elit{
+    padding: 12px;
+}
+.foreee{
+    text-align: center;
+    position: relative;
+    bottom: 60px;
+}
+.login{
+    text-align: right;
+    position: relative;
+    bottom: 140px;
+    right: 350px;
+}
+.swag{
+text-align: right;
+position: relative;
+bottom: 185px;
+right: 200px;
+}
+.logic{
+    text-align: right;
+    position: relative;
+    bottom:228px ;
+    right: 40px;
+}
+hr{
+    position: relative;
+    bottom: 190px;
+}
+.poyon{
+    background-color: #F2F4F5;
+    height: 400px;
+    position: relative;
+    bottom: 200px;
+   
+}
+
+.kiding{
+    display: flex;
+    gap: 160px;
+    padding: 12px;
+    font-weight: bold;
+}
+.weere p{
+    position: relative;
+    bottom: 500px;
+    left: 12px;
+}
+.dppp p:hover{
+    color: #9ba0a1;
+}
+.oLloo p{
+    position: relative;
+    bottom: 625px;
+    left: 330px;
+}
+.about p:hover{
+    color: #9ba0a1;
+}
+
+.menu p{
+    position: relative;
+    bottom: 760px;
+    left: 620px;
+}
+.ffff p:hover{
+    color: #9ba0a1;
+}
+.chossen p{
+    position: relative;
+    bottom: 880px;
+    left: 880px;
+}
+.footer p:hover{
+    color: #9ba0a1;
+}
+.final p{
+    position: relative;
+    bottom: 1050px;
+    left: 1050px;
+    font-weight: bold;
+}
+.last img{
+    position: relative;
+    bottom: 1019px;
+    left: 1099px;
+    width: 40px;
+    border-radius: 20px;
+}
+.part-5 img{
+    position: relative;
+    bottom:1069px ;
+    left: 1170px;
+    border-radius: 20px;
+    width:40PX ;
+}
+.part-17 img{
+     position: relative;
+    bottom:1120px ;
+    left: 1235px;
+    border-radius: 20px;
+    width:40PX ;
+}
+.akhiri img{
+     position: relative;
+    bottom:1178px ;
+    left: 1295px;
+    border-radius: 20px;
+    width:40PX ;
+}
+.veeer p{
+    font-weight: bold;
+    background-color: #002F34;
+    color:white;
+    height: 100px;
+    position: relative;
+    bottom: 995px;
+    padding: 12px;
+    text-align: right;
+}
+.veeer p{
+      align-items: center;
+}
